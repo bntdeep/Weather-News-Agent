@@ -1,0 +1,6 @@
+langgraph>=0.3
+langchain-openai>=0.3
+langchain-mcp-adapters>=0.1
+mcp>=1.6
+pydantic-settings>=2.0
+python-dotenv>=1.0
