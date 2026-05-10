@@ -19,9 +19,6 @@ ENV/
 # Environment / secrets
 .env
 
-# Evaluation results (generated, not source)
-results/evaluation_report.md
-
 # npm cache
 /tmp/npm-cache-weather-agent/
 

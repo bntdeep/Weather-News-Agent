@@ -1,0 +1,13 @@
+graph TD
+    ClassifyIntent["Classify Intent"] -->|weather| WeatherNode["Weather Node"]
+    ClassifyIntent -->|news| NewsNode["News Node"]
+    ClassifyIntent -->|mixed| WeatherNode
+    ClassifyIntent -->|off_topic| DeclineNode["Decline Node"]
+
+    WeatherNode -->|to news_node if mixed| NewsNode
+    WeatherNode -->|to aggregator_node otherwise| AggregatorNode["Aggregator Node"]
+    NewsNode --> AggregatorNode
+
+    AggregatorNode --> ValidatorNode["Validator Node"]
+    ValidatorNode --> END["End"]
+    DeclineNode --> END
